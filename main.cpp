@@ -1,7 +1,13 @@
 #include <iostream>
 
-#include "src/prime.hpp"
+#include "src/factorizer.hpp"
 
 int main() {
-  // Your driver program goes here
+  Factorizer factors;
+  vector<int> factorVector = factors.primeFactors(21);
+
+  for (const auto i : factorVector)
+    cout << i << " ";
+
+  return 0;
 }
